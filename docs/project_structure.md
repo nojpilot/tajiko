@@ -1,0 +1,63 @@
+# Project structure and modules
+
+## Root
+- README.md
+- requirements.txt
+- .env.example
+- docs/
+- data/
+- bot/
+
+## docs/
+- docs/pedagogy.md
+- docs/curriculum.md
+- docs/lesson_format.md
+- docs/tasks.md
+- docs/architecture.md
+- docs/content_samples.md
+- docs/tone_of_voice.md
+- docs/qa_checklist.md
+- docs/roadmap.md
+- docs/b2_plus.md
+- docs/tajik_language_aspects.md
+- docs/technical_design.md
+- docs/project_structure.md
+
+## data/
+- data/lessons/a0/lesson_01_alphabet.json
+- data/lessons/a0/lesson_03_greetings.json
+- data/lessons/a1/lesson_05_present.json
+- data/lexicon/a0_core.csv
+- data/lexicon/a1_daily.csv
+- data/lexicon/a2_core.csv
+- data/lexicon/b1_core.csv
+- data/lexicon/b2_core.csv
+- data/dialogues/a0_greetings.json
+- data/dialogues/a1_cafe.json
+- data/dialogues/a2_travel.json
+- data/dialogues/b1_opinion.json
+- data/dialogues/b2_formal.json
+- data/templates/task_templates.json
+
+## bot/
+- bot/main.py
+- bot/config.py
+- bot/context.py
+- bot/db.py
+- bot/models.py
+- bot/state.py
+- bot/handlers/start.py
+- bot/handlers/lesson.py
+- bot/handlers/review.py
+- bot/handlers/profile.py
+- bot/handlers/menu.py
+- bot/handlers/__init__.py
+- bot/services/content_loader.py
+- bot/services/lesson_engine.py
+- bot/services/srs.py
+- bot/services/progress.py
+- bot/services/scheduler.py
+- bot/services/__init__.py
+- bot/ui/keyboards.py
+- bot/ui/texts.py
+- bot/ui/__init__.py

@@ -1,0 +1,36 @@
+word_tg,translit,ru,pos,level,tags
+дирӯз,diroz,вчера,adv,A2,time
+фардо,fardo,завтра,adv,A2,time
+оянда,oyanda,будущее,noun,A2,time
+гузашта,gozashta,прошлое,noun,A2,time
+сафар,safar,поездка,noun,A2,travel
+чипта,chipta,билет,noun,A2,travel
+автобус,avtobus,автобус,noun,A2,travel
+қатор,qator,поезд,noun,A2,travel
+фурудгоҳ,furudgoh,аэропорт,noun,A2,travel
+истгоҳ,istgoh,станция,noun,A2,travel
+нақша,naqsha,план,noun,A2,plan
+ният,niyat,намерение,noun,A2,plan
+даъват,daavat,приглашение,noun,A2,social
+вохӯрӣ,vohuri,встреча,noun,A2,social
+табиб,tabib,врач,noun,A2,health
+дору,doru,лекарство,noun,A2,health
+муоина,muoina,осмотр,noun,A2,health
+машварат,mashvarat,консультация,noun,A2,health
+андоза,andoza,размер,noun,A2,shopping
+ранг,rang,цвет,noun,A2,shopping
+мувофиқ,muvofiq,подходит,adj,A2,shopping
+иваз кардан,ivaz kardan,обменять,verb,A2,shopping
+калонтар,kalontar,больше,adj,A2,comparison
+хурдтар,khurdtar,меньше,adj,A2,comparison
+беҳтар,behtar,лучше,adj,A2,comparison
+беҳтарин,behtarin,лучший,adj,A2,comparison
+камтар,kamtar,меньше,adj,A2,comparison
+бори аввал,bori avval,впервые,adv,A2,experience
+бори охир,bori ohir,в последний раз,adv,A2,experience
+таҷриба,tajriba,опыт,noun,A2,experience
+донишгоҳ,donishgoh,университет,noun,A2,study
+имтиҳон,imtihon,экзамен,noun,A2,study
+вазифа,vazifa,задание,noun,A2,study
+иҷозат,ijozat,разрешение,noun,A2,polite
+мумкин аст,mumkin ast,можно,phrase,A2,polite

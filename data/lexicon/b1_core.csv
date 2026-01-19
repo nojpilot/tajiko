@@ -1,0 +1,36 @@
+word_tg,translit,ru,pos,level,tags
+фикр,fikr,мнение,noun,B1,opinion
+ба фикри ман,ba fikri man,по моему мнению,phrase,B1,opinion
+ман фикр мекунам,man fikr mekunam,я думаю,phrase,B1,opinion
+зеро,zero,потому что,conj,B1,connector
+чунки,chunki,потому что,conj,B1,connector
+аз ин сабаб,az in sabab,по этой причине,phrase,B1,connector
+ахбор,akhbor,новости,noun,B1,media
+манбаъ,manba,источник,noun,B1,media
+боэътимод,boetimod,надежный,adj,B1,media
+хабар,khabar,новость,noun,B1,media
+афзалият,afzaliyat,преимущество,noun,B1,work
+камбудӣ,kambudi,недостаток,noun,B1,work
+маош,maosh,зарплата,noun,B1,work
+муҳити зист,muhiti zist,окружающая среда,noun,B1,environment
+ифлосшавӣ,ifloshavi,загрязнение,noun,B1,environment
+партов,partov,отходы,noun,B1,environment
+ҳифз,hifz,защита,noun,B1,environment
+агар,agar,если,conj,B1,conditional
+пас,pas,тогда,adv,B1,conditional
+гуфт,guft,сказал,verb,B1,reported
+гуфт ки,guft ki,сказал что,phrase,B1,reported
+шикоят,shikoyat,жалоба,noun,B1,complaint
+розӣ нестам,rozi nestam,недоволен,phrase,B1,complaint
+мушкиле ҳаст,mushkile hast,есть проблема,phrase,B1,complaint
+аввалан,avvalan,во-первых,adv,B1,argument
+сониян,soniyan,во-вторых,adv,B1,argument
+хулоса,khulosa,итог,noun,B1,argument
+далел,dalel,аргумент,noun,B1,argument
+анъана,anana,традиция,noun,B1,culture
+ҷашн,jashn,праздник,noun,B1,culture
+Наврӯз,Navruz,Навруз,noun,B1,culture
+меҳмоннавозӣ,mehmonnavozi,гостеприимство,noun,B1,culture
+пеш аз он ки,pesh az on ki,перед тем как,phrase,B1,time
+пас аз он ки,pas az on ki,после того как,phrase,B1,time
+то даме ки,to dame ki,пока,phrase,B1,time

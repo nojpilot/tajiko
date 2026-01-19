@@ -1,0 +1,41 @@
+{
+  "task_types": [
+    {
+      "type": "mcq",
+      "fields": ["prompt", "options", "answer"],
+      "example": {
+        "prompt": "Выбери перевод: 'дом'",
+        "options": ["хона", "кӯча", "об"],
+        "answer": "хона"
+      }
+    },
+    {
+      "type": "input",
+      "fields": ["prompt", "answer"],
+      "example": {
+        "prompt": "Переведи: 'Я иду'",
+        "answer": "Ман меравам"
+      }
+    },
+    {
+      "type": "order",
+      "fields": ["prompt", "tokens", "answer"],
+      "example": {
+        "prompt": "Составь предложение: мы / сегодня / читаем",
+        "tokens": ["Мо", "имрӯз", "мехонем"],
+        "answer": "Мо имрӯз мехонем"
+      }
+    },
+    {
+      "type": "match",
+      "fields": ["prompt", "pairs"],
+      "example": {
+        "prompt": "Соотнеси слова",
+        "pairs": [
+          {"tg": "об", "ru": "вода"},
+          {"tg": "чой", "ru": "чай"}
+        ]
+      }
+    }
+  ]
+}
